@@ -1,0 +1,224 @@
+Treemap	Карта диска
+Sunburst	Кольцевая диаграмма
+Scan a location to see its storage chart.	Просканируйте диск или папку, чтобы увидеть диаграмму.
+Select a chart to show it.	Выберите тип диаграммы.
+Scan	Сканировать
+Stop	Стоп
+Stopping…	Остановка…
+Stopping:	Остановка…
+Browse…	Обзор…
+Browse:	Обзор…
+Folder path	Путь к папке
+Tools	Инструменты
+Settings	Настройки
+Starkee DiskMap Settings	Настройки Starkee DiskMap
+Drives	Диски
+Choose a drive or folder to scan	Выберите диск или папку для сканирования
+Choose a drive or folder to analyze.	Выберите диск или папку для анализа.
+Reading file records:	Чтение файловых записей…
+Files and folders	Файлы и папки
+Collapse all	Свернуть все
+Extensions	Расширения
+Scan a location to see file types.	Просканируйте диск или папку, чтобы увидеть типы файлов.
+Clear highlight	Снять выделение
+Type	Тип
+Allocated	Занято
+No extension	Без расширения
+Name	Имя
+Parent usage	Доля папки
+% of parent	% папки
+Files	Файлы
+File	Файл
+Folder	Папка
+Video	Видео
+Archive	Архив
+Program	Программа
+Code	Код
+System file	Системный файл
+Browse	Список
+Search	Поиск
+Compare with last scan	Сравнение со сканом
+Bloat Radar	Поиск лишнего
+Duplicates	Дубликаты
+Export Report	Экспорт отчёта
+Interactive HTML	Интерактивный HTML
+Export HTML report	Экспорт HTML-отчёта
+Show in tree	Показать в дереве
+Show flagged items	Показать найденное
+Name or *.mp4	Имя или *.mp4
+Min size · 1 GB	Мин. размер · 1 ГБ
+Modified in last N days	Изменено за последние N дней
+Growth only	Только рост
+Folder totals	Итоги папок
+Include rollups	Показывать сводные итоги
+Min change · 1 MB	Мин. изменение · 1 МБ
+Start scan	Начать сканирование
+Rescan location	Повторить сканирование
+Hide chart	Скрыть диаграмму
+Toggle Treemap	Показать или скрыть диаграмму
+Quick Preview	Быстрый просмотр
+Show in Explorer	Показать в Проводнике
+Copy full path	Копировать полный путь
+Inspect links	Ссылки
+Find locking processes	Найти блокирующие процессы
+Move to Recycle Bin	В корзину
+Delete permanently	Удалить безвозвратно
+Move to another drive…	Перенести на другой диск…
+Move to another drive:	Перенести на другой диск…
+Compress folder · LZX	Сжать папку · LZX
+Cancel	Отмена
+Continue	Продолжить
+Apply	Применить
+Scan & Engine	Сканирование
+Exclusions	Исключения
+Display & Treemap	Оформление
+System & Safety	Система
+Scan engine	Движок сканирования
+Auto	Авто
+Force MFT	Только MFT
+Force Standard Walker	Только обычный обход
+Worker threads	Рабочие потоки
+Save snapshot after each completed scan	Сохранять снимок после каждого сканирования
+Snapshots per location	Снимков на одну папку
+Ignore junctions and symlinks · count hard links once	Пропускать Junction и символьные ссылки, учитывать жёсткие ссылки один раз
+System metadata	Системные метаданные
+Hide completely	Скрыть
+Show without counting	Показать без учёта размера
+Show normally	Показать и учитывать
+Excluded paths or masks · one per line	Исключённые пути и маски · по одному в строке
+Ignore list · one path or wildcard per line	Пути и маски исключений · по одному в строке
+Decimal · KB, MB, GB	Десятичные · КБ, МБ, ГБ
+Binary · KiB, MiB, GiB	Двоичные · КиБ, МиБ, ГиБ
+Min tile size (px)	Минимальная плитка (пкс)
+Max depth	Глубина
+Full	Полная
+Color scheme	Цветовая схема
+Size · Monochrome	Размер · монохром
+Types · Muted	Типы · приглушённые
+Types · Pastel	Типы · пастельные
+Types · Monochrome	Типы · монохром
+Age · Heatmap	Возраст · тепловая карта
+UI Scale	Масштаб интерфейса
+Delete key permanently removes folders	Клавиша Delete удаляет папки безвозвратно
+Confirm recycle at GiB (0 = always)	Подтверждать отправку в корзину от ГиБ (0 = всегда)
+Portable mode · save next to starkee-diskmap.exe	Портативный режим · хранить рядом с starkee-diskmap.exe
+Windows Explorer integration	Интеграция с Проводником
+Register this executable	Зарегистрировать этот EXE
+Install	Установить
+Remove	Удалить
+Installed	Установлено
+Not installed	Не установлено
+Not checked	Не проверено
+Could not read registration	Не удалось прочитать регистрацию
+Registered to a different executable	Зарегистрирован другой EXE
+Command Palette	Палитра команд
+Command Palette · Ctrl+K	Палитра команд · Ctrl+K
+Search commands or scanned folders	Поиск команд и просканированных папок
+Live NTFS activity	Активность NTFS
+Start USN monitoring	Начать мониторинг USN
+Stop monitoring	Остановить мониторинг
+Refresh scan	Обновить сканирование
+Hidden storage reserves	Скрытые резервы диска
+Query shadow storage and copies	Запросить хранилище и теневые копии
+Virtual disks in this scan	Виртуальные диски в сканировании
+No VHDX files in this scan.	VHDX-файлы не найдены.
+Compress folder with LZX	Сжать папку с LZX
+Compact VHDX	Сжать VHDX
+Compact	Сжать
+Links	Ссылки
+File Lock Inspector	Блокировки файлов
+End and retry	Завершить и повторить
+End process	Завершить процесс
+End locking process?	Завершить блокирующий процесс?
+Move with Junction	Перенос с Junction
+Choose destination folder	Выбрать папку назначения
+Remove the verified original after the move	Удалить проверенный оригинал после переноса
+Copy and move	Скопировать и перенести
+Size × Age	Размер × Возраст
+File size	Размер файла
+< 30 days	< 30 дней
+30–180 days	30–180 дней
+> 180 days	> 180 дней
+< 10 MB	< 10 МБ
+10 MB–1 GB	10 МБ–1 ГБ
+> 1 GB	> 1 ГБ
+Clear size and age filter	Сбросить фильтр размера и возраста
+Root	Корень
+Up	Вверх
+Smaller items	Мелкие файлы
+Minimize	Свернуть
+Maximize	Развернуть
+Restore	Восстановить
+Close	Закрыть
+Starkee DiskMap · Request permissions	Starkee DiskMap · Запрос прав
+Fast scanning	Быстрое сканирование
+Fast scanning needs administrator permissions. Restart with elevated permissions?	Для быстрого сканирования нужны права администратора. Перезапустить с повышенными правами?
+Yes	Да
+Skip	Пропустить
+Don't show again	Больше не показывать
+Administrator request was cancelled.	Запрос прав администратора отменён.
+Directory walk	Обычный обход
+Scan complete	Сканирование завершено
+Scan stopped	Сканирование остановлено
+Scan worker closed unexpectedly	Сканер неожиданно завершился
+Path copied	Путь скопирован
+Moved to Recycle Bin	Перемещено в корзину
+Folder deleted permanently	Папка удалена безвозвратно
+Enter a directory path.	Введите путь к папке.
+This deletes the folder and its contents. You cannot undo it.	Папка и всё её содержимое будут удалены безвозвратно.
+No link target or hard-link paths found.	Цель ссылки или пути жёстких ссылок не найдены.
+Folder query is limited to 4,096 regular files.	Проверяются до 4096 обычных файлов в папке.
+Restart Manager found no locking processes for the queried files.	Restart Manager не нашёл блокирующих процессов для проверенных файлов.
+Close apps using this folder. Starkee DiskMap verifies the copy before replacing the old path with a junction.	Закройте приложения, использующие папку. Starkee DiskMap проверит копию перед заменой исходного пути на Junction.
+The scan has structural or untracked changes.	В структуре дерева есть изменения, которые требуют нового сканирования.
+The gap also includes exclusions and inaccessible files.	Разница включает исключения и недоступные файлы.
+Sampling files:	Проверяем выборку файлов…
+Sampling files…	Проверяем выборку файлов…
+Force MFT requires an NTFS volume root. It requests elevation on the next launch.	Режим MFT требует корень тома NTFS и запросит права при следующем запуске.
+When off, link entries are visible and hard links count separately. Link targets are skipped.	Когда опция выключена, ссылки видны, а жёсткие ссылки учитываются отдельно. Цели ссылок не обходятся.
+Wait for the running scan to finish	Дождитесь завершения сканирования
+No allocated space in this folder	В этой папке нет выделенного места
+Smaller matches	Мелкие совпадения
+Parent folders	Родительские папки
+Export cancelled	Экспорт отменён
+Export stopped	Экспорт прерван
+No known caches or project artifacts found in this scan.	Известные кэши и артефакты проектов в этом скане не найдены.
+Run another scan of this location to compare it with the saved snapshot.	Просканируйте то же место ещё раз, чтобы сравнить с сохранённым снимком.
+Last access may be disabled or delayed by Windows.	Windows может обновлять время доступа с задержкой или вовсе его не записывать.
+Use a size such as 1 GB	Введите размер, например 1 GB
+Enter a size such as 1 MB	Введите размер, например 1 MB
+Find possible duplicates	Найти возможные дубликаты
+Duplicate check stopped unexpectedly.	Поиск дубликатов неожиданно прервался.
+Files ≥ 50 MB · compares the first and last 64 KB · system and app locations excluded	Файлы от 50 МБ · сравниваются первые и последние 64 КБ · системные папки исключены
+Watching for changes. For live sizes, scan with NTFS MFT first.	Отслеживаем изменения. Чтобы размеры обновлялись, сначала просканируйте NTFS через MFT.
+Explorer menu installed	Пункт Проводника установлен
+Explorer menu removed	Пункт Проводника удалён
+Settings saved · Scan to apply engine and exclusions	Настройки сохранены. Пересканируйте, чтобы применить движок и исключения.
+Saved scan restored	Сохранённый скан восстановлен
+Switching drive:	Переключение диска…
+Stopping scan:	Остановка сканирования…
+Scanning:	Сканирование…
+Process ended	Процесс завершён
+Copying and verifying folder…	Копирование и проверка папки…
+Add or remove “Анализировать через Starkee DiskMap” in the folder context menu for this Windows account.	Добавьте или удалите пункт «Анализировать через Starkee DiskMap» в меню папок текущего пользователя.
+Folder depth	Глубина папок
+File types	Типы файлов
+Modified age	Возраст
+Filter scanned files by allocated size and modification age	Отфильтровать файлы по выделенному размеру и дате изменения
+Storage overview	Обзор диска
+Used	Занято
+Free	Свободно
+File count	Количество файлов
+Scan failed	Ошибка сканирования
+Inaccessible entries	Недоступные записи
+Permission request failed	Не удалось запросить права
+Could not save your choice	Не удалось сохранить выбор
+With this option off, Delete moves items to the Recycle Bin. Shift+Delete confirms permanent folder removal.	Когда опция выключена, Delete отправляет файлы в корзину. Shift+Delete удаляет папку безвозвратно после подтверждения.
+Applies to volume metadata, Recycle Bin, System Volume Information and paging / hibernation files. Uncounted folders are shown as placeholders.	Относится к метаданным тома, корзине, System Volume Information и файлам подкачки и гибернации. Неучтённые папки показываются без содержимого.
+Reset chart zoom and position	Сбросить масштаб и положение
+Wheel to zoom, drag to move	Колесо — масштаб, перетаскивание — перемещение
+Inspect with Starkee DiskMap	Анализировать через Starkee DiskMap
+Update available	Доступно обновление
+Update and restart	Обновить и перезапустить
+Downloading and verifying the update…	Скачиваем и проверяем обновление…
+Could not download or install the update.	Не удалось скачать или установить обновление.

@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Starkee DiskMap Report</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;font:15px system-ui;background:#14171d;color:#ebf0f9}
+body{max-width:1050px;margin:32px auto;padding:0 18px}h1{font-size:23px}
+button{background:#222c3b;color:inherit;border:1px solid #394550;border-radius:6px;padding:6px 9px;cursor:pointer}
+button:hover,button:focus-visible{background:#2a4b79}#map{width:100%;height:290px;background:#1b2028;border-radius:8px;margin:12px 0}
+svg g{cursor:pointer}svg g:hover rect,svg g:focus rect{stroke:white;stroke-width:3}svg text{fill:white;font-size:13px;pointer-events:none}
+li{margin:6px 0}ol{padding-left:20px}small{color:#a1adbf}
+</style>
+<h1>Starkee DiskMap Report</h1><nav id="trail"></nav><svg id="map" viewBox="0 0 1000 290" preserveAspectRatio="none" aria-label="Storage treemap"></svg>
+<p id="details" aria-live="polite"></p><ol id="rows"></ol><button id="more" hidden>Show more</button>
+<script id="data" type="application/json"><!-- DATA --></script>
+<script>
+"use strict";
+const entries=JSON.parse(document.querySelector("#data").textContent).entries;
+const byId=new Map(entries.map(row=>[row[0],row])), children=new Map();
+for(const row of entries.slice(1)){if(!children.has(row[1]))children.set(row[1],[]);children.get(row[1]).push(row)}
+const format=n=>{const units=["B","KiB","MiB","GiB","TiB","PiB"];let i=0;while(n>=1024&&i<units.length-1){n/=1024;i++}return n.toFixed(i?1:0)+" "+units[i]};
+const trail=document.querySelector("#trail"), map=document.querySelector("#map"), rows=document.querySelector("#rows"), details=document.querySelector("#details"), more=document.querySelector("#more");
+const svg=(tag,attributes)=>{const el=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [key,value] of Object.entries(attributes))el.setAttribute(key,value);return el};
+function button(text,run){const el=document.createElement("button");el.textContent=text;el.onclick=run;return el}
+function render(id){
+ const row=byId.get(id), kids=[...(children.get(id)||[])].sort((a,b)=>b[3]-a[3]);
+ trail.replaceChildren();map.replaceChildren();rows.replaceChildren();
+ const chain=[];for(let current=row;current;current=byId.get(current[1]))chain.unshift(current);
+ for(const entry of chain){if(trail.childNodes.length)trail.append(" / ");trail.append(button(entry[2],()=>render(entry[0])))}
+ details.textContent=format(row[3])+" allocated · "+kids.length+" items";
+ const visible=kids.filter(e=>e[3]>0).slice(0,48), rest=row[3]-visible.reduce((sum,e)=>sum+e[3],0);
+ if(rest>0&&visible.length)visible.push([-1,id,"Other items",rest,false]);
+ function tiles(items,x,y,w,h){
+  if(!items.length)return;
+  if(items.length===1){
+   const entry=items[0], group=svg("g",entry[0]<0?{}:{tabindex:0,role:"button"});
+   group.append(svg("rect",{x,y,width:w,height:h,fill:["#345779","#366691","#437bb7"][Math.abs(entry[0])%3],stroke:"#14171d"}));
+   const title=svg("title",{});title.textContent=entry[2]+" · "+format(entry[3]);group.append(title);
+   if(w>70&&h>24){const text=svg("text",{x:x+5,y:y+17});const count=Math.max(1,Math.floor(w/8)-1);text.textContent=entry[2].length>count?entry[2].slice(0,count)+"…":entry[2];group.append(text)}
+   if(entry[0]>=0){group.onclick=()=>render(entry[0]);group.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();render(entry[0])}}}
+   map.append(group);return;
+  }
+  const total=items.reduce((sum,e)=>sum+e[3],0);let cut=1, part=items[0][3];
+  while(cut<items.length-1&&part+items[cut][3]/2<total/2)part+=items[cut++][3];
+  const ratio=part/total;
+  if(w>=h){tiles(items.slice(0,cut),x,y,w*ratio,h);tiles(items.slice(cut),x+w*ratio,y,w*(1-ratio),h)}
+  else{tiles(items.slice(0,cut),x,y,w,h*ratio);tiles(items.slice(cut),x,y+h*ratio,w,h*(1-ratio))}
+ }
+ tiles(visible,0,0,1000,290);
+ let cursor=0;
+ function append(){for(const entry of kids.slice(cursor,cursor+200)){const li=document.createElement("li");li.append(button(entry[2],()=>render(entry[0])),"  "+format(entry[3]));rows.append(li)}cursor+=200;more.hidden=cursor>=kids.length}
+ more.onclick=append;append();
+}
+render(0);
+</script></html>
